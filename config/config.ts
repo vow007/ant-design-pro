@@ -79,6 +79,12 @@ export default defineConfig({
               component: './ListTableList',
             },
             {
+              name: 'migration',
+              icon: 'cloudSync',
+              path: '/migration',
+              component: './Migration',
+            },
+            {
               component: './404',
             },
           ],
